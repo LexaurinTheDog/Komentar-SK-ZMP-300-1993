@@ -52,6 +52,13 @@ Odsek 7 upravuje povolenie neutrálneho mena a priezviska pre osobu, u ktorej pr
 
 Príklad: Matka, ktorá nie je vydatá za otca dieťaťa a dieťa s ňou žije, môže žiadať, aby dieťa s priezviskom otca používalo ako ďalšie aj jej priezvisko. Nesúhlas otca nie je prekážkou a nie je potrebné rozhodnutie súdu.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [3Sžo/69/2014](https://obcan.justice.sk/content/public/item/7092ad27-de3f-40aa-a10c-bb8b4645e1cc) — 3. 3. 2015, rozsudok · [karta rozhodnutia](judikatura/NS-SR-3Sžo-69-2014.md)
+  > „Je preto vecou konkrétneho prípadu, či dôjde k takým okolnostiam, ktoré budú podkladom pre rozhodnutie súdu. Najčastejším dôvodom na povolenie zmeny priezviska je hanlivé priezvisko.“
+  >
+  > „K dôvodom hodným osobitného zreteľa môže dôjsť vo vzťahu k určitým druhom konania, kde sa tieto často vyskytujú a tento dôvod je daný charakterom tohto konania.“
+
 ### § 7
 
 **Znenie predpisu:**
@@ -223,6 +230,13 @@ Odsek 3 upravuje žiadosť za maloletého: podávajú ju obaja rodičia ako zák
 Odsek 6 sa týka zastúpenia: žiadosť podaná inou osobou musí obsahovať jej údaje a vzťah k dotknutej osobe, splnomocnenec predkladá písomné plnomocenstvo s osvedčeným podpisom dotknutej osoby, a to výslovne na konanie o zmenu mena alebo priezviska. Všeobecné plnomocenstvo bez tejto špecifikácie teda nestačí.
 
 Príklad: Matka žiada o zmenu priezviska 12-ročného syna podľa § 6 ods. 1. Otec súhlas odmieta, preto matka musí najprv dosiahnuť rozhodnutie súdu nahrádzajúce jeho súhlas a predložiť ho k žiadosti.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [7Cdo/211/2018](https://www.nsud.sk/data/att/7fa/682927.645f93.pdf) — 10. 12. 2018, rozsudok · [karta rozhodnutia](judikatura/NS-SR-7Cdo-211-2018.md)
+  > „Dovolací súd považuje za potrebné dodať, že súd prvej inštancie rozhodoval o návrhu matky maloletého o nahradenie súhlasu otca na zmenu mena maloletého v zmysle § 11 ods. 3 písm. a/ zákona č. 300/1993 Z.z.“
+  >
+  > „Je nesporné, že rozhodovanie o nahradení súhlasu druhého z rodičov na zmenu mena alebo priezviska maloletého patrí podľa uvedeného ustanovenia do právomoci súdu.“
 
 #### Zmena mena pri osvojení
 
