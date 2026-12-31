@@ -21,7 +21,7 @@ Vyťažené boli 2 judikatúrne tézy z 2 miestnych rozhodnutí.
 
 ### [§ 11](02-zmena-mena-a-zmena-priezviska.md)
 
-- *NS SR* [7Cdo/211/2018](judikatura/NS-SR-7Cdo-211-2018.md) ([plný text](https://www.nsud.sk/data/att/7fa/682927.645f93.pdf)) — 10. 12. 2018, rozsudok, citovaná pasáž
+- *NS SR* [7Cdo/211/2018](judikatura/NS-SR-7Cdo-211-2018.md) ([plný text](https://www.nsud.sk/data/att/7fa/682927.645f93.pdf)) — 10. 12. 2018, uznesenie, citovaná pasáž
   > „Dovolací súd považuje za potrebné dodať, že súd prvej inštancie rozhodoval o návrhu matky maloletého o nahradenie súhlasu otca na zmenu mena maloletého v zmysle § 11 ods. 3 písm. a/ zákona č. 300/1993 Z.z.“
   >
   > „Je nesporné, že rozhodovanie o nahradení súhlasu druhého z rodičov na zmenu mena alebo priezviska maloletého patrí podľa uvedeného ustanovenia do právomoci súdu.“
